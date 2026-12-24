@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tgz
+*.log
+.angular/
+.nuxt/
+.output/
+.svelte-kit/
+.react-router/
+build/
+_site/

@@ -1,0 +1,14 @@
+{
+  "name": "sitoanorma-node-example",
+  "private": true,
+  "type": "module",
+  "scripts": { "express": "node express.mjs", "fastify": "node fastify.mjs", "hono": "node hono.mjs" },
+  "dependencies": {
+    "@hono/node-server": "^2.0.0",
+    "@sitoanorma/cookie-banner": "^0.21.0",
+    "@sitoanorma/node": "file:../sitoanorma-node-0.1.0.tgz",
+    "express": "^5.0.0",
+    "fastify": "^5.0.0",
+    "hono": "^5.0.0"
+  }
+}

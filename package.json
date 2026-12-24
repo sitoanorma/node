@@ -1,0 +1,102 @@
+{
+  "name": "@sitoanorma/node",
+  "version": "0.1.0",
+  "description": "Middleware per Express, Fastify e Hono: inserisce il banner dei cookie di SitoANorma nelle pagine HTML e blocca script ed embed di terze parti fino al consenso.",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./express": {
+      "types": "./dist/express.d.ts",
+      "import": "./dist/express.js"
+    },
+    "./fastify": {
+      "types": "./dist/fastify.d.ts",
+      "import": "./dist/fastify.js"
+    },
+    "./hono": {
+      "types": "./dist/hono.d.ts",
+      "import": "./dist/hono.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "sitoanorma",
+    "express",
+    "fastify",
+    "hono",
+    "middleware",
+    "nodejs",
+    "cookie",
+    "cookie-banner",
+    "consent",
+    "consent-mode",
+    "gdpr",
+    "garante-privacy",
+    "data-legal"
+  ],
+  "homepage": "https://sitoanorma.it",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sitoanorma/node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sitoanorma/node/issues"
+  },
+  "author": "Magazzini UFO",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test:unit": "node --test \"test/*.test.*\"",
+    "test": "npm run typecheck && npm run build && npm run test:unit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@sitoanorma/embed": ">=0.14.0 <1"
+  },
+  "peerDependencies": {
+    "@sitoanorma/cookie-banner": ">=0.21.0 <1",
+    "express": ">=4.18.0",
+    "fastify": ">=5.0.0",
+    "hono": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "express": {
+      "optional": true
+    },
+    "fastify": {
+      "optional": true
+    },
+    "hono": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@sitoanorma/cookie-banner": "^0.21.0",
+    "typescript": "6.0.3",
+    "@types/node": "^24.0.0",
+    "express": "^5.0.0",
+    "@types/express": "^5.0.0",
+    "fastify": "^5.0.0",
+    "hono": "^5.0.0",
+    "compression": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
